@@ -1,7 +1,7 @@
-# Byteable AI Challenge: [Industry Name] CRM
+# Byteable AI Challenge: Law CRM
 
-**Applicant Name:** [Your Name]
-**Role Applied For:** [e.g., Certified Engineer / Internship / Paid Role]
+**Applicant Name:** Mukhil Sundararaj Gowthaman
+**Role Applied For:** Artificial Intelligence Intern
 
 ## 📹 Demo Video
 **Loom Link:** [Insert your Loom video link here]
@@ -10,7 +10,7 @@
 ---
 
 ## 🚀 Project Overview
-This project is a Base CRM for a **[Law Firm / Car Dealership / Ad Agency]** built using the Byteable AI workflow.
+This project is a Base CRM for a **Law Firm** built using the Byteable AI workflow.
 
 ### Core Features Implemented
 - [ ] **CRM Core:** Contacts, Deals/Pipeline, Notes/Tasks
