@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --foreground-rgb: 255, 255, 255;
+  --background-start-rgb: 23, 23, 23;
+  --background-end-rgb: 23, 23, 23;
+}
+
+body {
+  color: rgb(var(--foreground-rgb));
+  background: rgb(var(--background-start-rgb));
+}
+
+@layer components {
+  .nav-link {
+    @apply flex items-center gap-3 px-4 py-3 rounded-lg transition-colors duration-200 text-slate-400 hover:text-white hover:bg-white/5;
+  }
+  .nav-link-active {
+    @apply bg-primary text-white hover:bg-primary/90;
+  }
+}
